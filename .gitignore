@@ -1,0 +1,9 @@
+.build/
+.npm-cache/
+.shots/
+.edge-profile*/
+.edge-pptr/
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
