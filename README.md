@@ -1,6 +1,6 @@
-# Synthetic Category Theory · 研究生导读
+#  Category Theory · 
 
-> Denis-Charles Cisinski、Bastiaan Cnossen、Kim Nguyen、Tashi Walde，《Synthetic Category Theory》（2026 年 7 月 12 日稿）的中文研究生导读：全书路线、逐章讲解要点、分级练习、16 周读书安排，以及复习用的定理与页码索引。
+> 尝试搜集一些cat相关的定理与页码索引。
 
 这是一个可以直接在线阅读的静态站点：Markdown 存原文，浏览器端用 KaTeX 渲染公式，不依赖任何外部 CDN。
 
