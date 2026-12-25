@@ -207,24 +207,6 @@
     });
   }
 
-  /* ---------- 仓库链接 ---------- */
-  function initRepoLink() {
-    var host = location.hostname;
-    var path = location.pathname.split('/').filter(Boolean)[0] || '';
-    var url = '#';
-    if (/\.github\.io$/i.test(host)) {
-      var user = host.replace(/\.github\.io$/i, '');
-      url = 'https://github.com/' + user + (path ? '/' + path : '');
-    }
-    ['repoLink', 'repoLinkFoot'].forEach(function (id) {
-      var el = document.getElementById(id);
-      if (el) {
-        if (url !== '#') el.href = url;
-        else el.removeAttribute('href');
-      }
-    });
-  }
-
   /* ---------- 主流程 ---------- */
   function fail(msg) {
     article.innerHTML =
@@ -286,7 +268,6 @@
 
   initTheme();
   initDrawer();
-  initRepoLink();
 
   var printBtn = document.getElementById('printBtn');
   if (printBtn) printBtn.addEventListener('click', function () { window.print(); });
